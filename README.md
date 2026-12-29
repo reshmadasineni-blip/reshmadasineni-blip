@@ -14,8 +14,6 @@ Welcome to my GitHub profile!
 - Python
 - Java
 - HTML
-- CSS
-- JavaScript
 - Flask
 - SQLite
 - Git & GitHub
